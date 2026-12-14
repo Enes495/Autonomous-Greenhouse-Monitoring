@@ -1,0 +1,4 @@
+-r requirements-imaging.txt
+openpyxl==3.1.5
+sensirion-i2c-driver==1.0.2
+sensirion-i2c-scd==0.1.2

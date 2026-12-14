@@ -1,0 +1,25 @@
+{
+  "data_root": "~/greenhouse_data",
+  "profiles_dir": "profiles",
+  "greenhouse_id": "GREENHOUSE_01",
+  "operator_id": "SYSTEMD",
+  "camera_index": 0,
+  "arm_port": "/dev/ttyUSB0",
+  "arm_baud": 9600,
+  "soil_port": "/dev/rfcomm0",
+  "leaf_par_port": "/dev/serial0",
+  "i2c_device": "/dev/i2c-1",
+  "steps_per_mm": 8.0,
+  "scan_pps": 280,
+  "move_pps": 400,
+  "ena_pin": 17,
+  "dir_pin": 27,
+  "pul_pin": 22,
+  "dir_fwd_is": 0,
+  "num_sections": 3,
+  "plants_per_section": 3,
+  "section_shift_mm": {
+    "1": 1030.0,
+    "2": 1020.0
+  }
+}

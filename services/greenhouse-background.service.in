@@ -1,0 +1,19 @@
+[Unit]
+Description=Greenhouse Continuous Background Sensor Service
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=@USER@
+WorkingDirectory=@ROOT@
+Environment="PYTHONUNBUFFERED=1"
+Environment=@CONFIG_ENV@
+ExecStart=@PYTHON@ -u @SCRIPT@
+Restart=always
+RestartSec=10
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target
